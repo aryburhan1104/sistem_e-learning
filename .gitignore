@@ -1,0 +1,13 @@
+# Dependencies
+/vendor/
+
+# Configuration (Optional: jika ingin merahasiakan db password di server lain)
+# config.php
+
+# Assets/Uploads (File yang diupload user sebaiknya tidak masuk git)
+/uploads/*
+!/uploads/.gitkeep
+
+# System files
+.DS_Store
+Thumbs.db
